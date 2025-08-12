@@ -1,0 +1,13 @@
+{
+    "mcpServers": {
+        "vps-initialize": {
+            "command": "node",
+            "args": [
+                "/home/oxy/mcp-vps-initialize/dist/index.js"
+            ],
+            "env": {
+                "LOG_LEVEL": "info"
+            }
+        }
+    }
+}
