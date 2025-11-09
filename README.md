@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server for automated VPS initialization and management. This tool provides SSH-based automation for setting up fresh VPS instances with common services and CI/CD pipelines.
 
+<a href="https://glama.ai/mcp/servers/@oxy-Op/DevPilot">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@oxy-Op/DevPilot/badge" alt="VPS Initialize MCP server" />
+</a>
+
 ## Features
 
 - 🔐 **SSH Authentication**: Supports both password and private key authentication
